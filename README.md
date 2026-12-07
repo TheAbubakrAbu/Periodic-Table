@@ -2,6 +2,8 @@
 
 The **Periodic Table Web App** is a web-based application built with JavaScript on Code.org. This project was developed as part of my **AP Computer Science Project** during my **sophomore (10th grade) year in Spring 2022**. It provides an engaging and educational tool for exploring and learning about the periodic table of elements.
 
+[![Try it on Code.org App Lab](https://img.shields.io/badge/try%20it-Code.org%20App%20Lab-00ADBC)](https://studio.code.org/projects/applab/n4gY-ijCWHme3Gd-qkeYFzcloQkXAf257XCrDwGSxRg) ![AP Computer Science, Spring 2022](https://img.shields.io/badge/AP%20Computer%20Science-Spring%202022-6E40C9) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black) [![Latest release](https://img.shields.io/github/v/release/TheAbubakrAbu/Periodic-Table?color=0D96F6)](https://github.com/TheAbubakrAbu/Periodic-Table/releases/latest) [![License: MIT](https://img.shields.io/github/license/TheAbubakrAbu/Periodic-Table?color=97CA00)](LICENSE)
+
 **[Try the Periodic Table Web App on Code.org](https://studio.code.org/projects/applab/n4gY-ijCWHme3Gd-qkeYFzcloQkXAf257XCrDwGSxRg)**
 
 ## About the Project
